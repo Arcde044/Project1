@@ -1,0 +1,102 @@
+brand_key,brand_country,region,note
+AUDI,Germany,Europe,VW Group
+BMW,Germany,Europe,
+MERCEDES-BENZ,Germany,Europe,
+MERCEDES,Germany,Europe,alias of MERCEDES-BENZ
+MERCEDES BENZ,Germany,Europe,alias of MERCEDES-BENZ
+DAIMLER,Germany,Europe,alias of MERCEDES-BENZ
+MAYBACH,Germany,Europe,Mercedes-Benz sub-brand
+ALPINA,Germany,Europe,BMW Group
+OPEL,Germany,Europe,Owner: Stellantis (Netherlands)
+PORSCHE,Germany,Europe,VW Group
+SMART,Germany,Europe,Joint venture Mercedes + Geely (China)
+VOLKSWAGEN,Germany,Europe,
+VW,Germany,Europe,alias of VOLKSWAGEN
+ASTON MARTIN,United Kingdom,Europe,
+BENTLEY,United Kingdom,Europe,VW Group
+JAGUAR,United Kingdom,Europe,Owner: Tata (India)
+LAND ROVER,United Kingdom,Europe,Owner: Tata (India)
+LANDROVER,United Kingdom,Europe,alias of LAND ROVER
+LOTUS,United Kingdom,Europe,Owner: Geely (China)
+MCLAREN,United Kingdom,Europe,
+MG,United Kingdom,Europe,"Founded in UK, owner SAIC (China) - YOUR DECISION: Europe or Asia?"
+MG ROEWE,United Kingdom,Europe,alias of MG
+MG MOTOR,United Kingdom,Europe,alias of MG
+ROEWE,United Kingdom,Europe,alias of MG
+MINI,United Kingdom,Europe,Owner: BMW Group
+ROLLS-ROYCE,United Kingdom,Europe,BMW Group
+ROLLS ROYCE,United Kingdom,Europe,alias of ROLLS-ROYCE
+MORGAN,United Kingdom,Europe,
+ALPINE,France,Europe,Renault Group
+BUGATTI,France,Europe,
+CITROEN,France,Europe,Stellantis
+CITROEN/DS,France,Europe,alias of CITROEN
+CITROËN,France,Europe,alias of CITROEN
+DS,France,Europe,Stellantis
+DS AUTOMOBILES,France,Europe,alias of DS
+PEUGEOT,France,Europe,Stellantis
+RENAULT,France,Europe,
+ABARTH,Italy,Europe,Stellantis
+ALFA ROMEO,Italy,Europe,Stellantis
+ALFA,Italy,Europe,alias of ALFA ROMEO
+FERRARI,Italy,Europe,
+FIAT,Italy,Europe,Stellantis
+LAMBORGHINI,Italy,Europe,VW Group
+LANCIA,Italy,Europe,Stellantis
+MASERATI,Italy,Europe,Stellantis
+CUPRA,Spain,Europe,VW Group
+SEAT,Spain,Europe,VW Group
+SKODA,Czechia,Europe,VW Group
+ŠKODA,Czechia,Europe,alias of SKODA
+VOLVO,Sweden,Europe,Owner: Geely (China)
+POLESTAR,Sweden,Europe,Owner: Geely (China)
+DACIA,Romania,Europe,Renault Group
+BUICK,USA,USA,General Motors
+CADILLAC,USA,USA,General Motors
+CHEVROLET,USA,USA,General Motors
+CHEVROLET/CORVETTE,USA,USA,alias of CHEVROLET
+CORVETTE,USA,USA,alias of CHEVROLET
+CHRYSLER,USA,USA,Stellantis
+DODGE,USA,USA,Stellantis
+FORD,USA,USA,
+GMC,USA,USA,General Motors
+JEEP,USA,USA,Stellantis
+LINCOLN,USA,USA,Ford
+RAM,USA,USA,Stellantis
+TESLA,USA,USA,
+DAIHATSU,Japan,Asia,Toyota group
+HONDA,Japan,Asia,
+INFINITI,Japan,Asia,Nissan group
+ISUZU,Japan,Asia,
+LEXUS,Japan,Asia,Toyota group
+MAZDA,Japan,Asia,
+MITSUBISHI,Japan,Asia,
+NISSAN,Japan,Asia,
+SUBARU,Japan,Asia,
+SUZUKI,Japan,Asia,
+TOYOTA,Japan,Asia,
+GENESIS,South Korea,Asia,Hyundai group
+HYUNDAI,South Korea,Asia,
+KIA,South Korea,Asia,Hyundai group
+SSANGYONG,South Korea,Asia,Now KG Mobility
+KGM,South Korea,Asia,alias of SSANGYONG
+KG MOBILITY,South Korea,Asia,alias of SSANGYONG
+AIWAYS,China,Asia,
+BYD,China,Asia,
+GWM,China,Asia,Great Wall Motor
+GREAT WALL,China,Asia,alias of GWM
+HONGQI,China,Asia,
+JAECOO,China,Asia,Chery group
+LEAPMOTOR,China,Asia,
+LYNK & CO,China,Asia,"Geely brand, HQ Gothenburg (Sweden) - YOUR DECISION"
+LYNK&CO,China,Asia,alias of LYNK & CO
+LYNK CO,China,Asia,alias of LYNK & CO
+MAXUS,China,Asia,SAIC
+NIO,China,Asia,
+OMODA,China,Asia,Chery group
+ORA,China,Asia,Great Wall Motor
+WEY,China,Asia,Great Wall Motor
+XPENG,China,Asia,
+ZEEKR,China,Asia,Geely
+MAHINDRA,India,Asia,
+TATA,India,Asia,
